@@ -1,0 +1,85 @@
+{
+  "id": "wayne_app_sub_001",
+  "name": "福利订阅",
+  "description": "应用订阅集合",
+  "updateTime": "2026-04-04T12:00:00.000Z",
+  "websites": [
+    {
+      "id": "fmovies",
+      "name": "fmovies",
+      "icon": "https://fmovies.11c/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/fmovies.js",
+      "description": "获取的影视站点: fmovies"
+    },
+    {
+      "id": "ole",
+      "name": "欧乐",
+      "icon": "https://api.olelive.com/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/ole.js",
+      "description": "获取的影视站点: 欧乐影视"
+    },
+    {
+      "id": "ystt",
+      "name": "影视天堂",
+      "icon": "https://ysttv.com/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/ystt.js",
+      "description": "获取的影视站点: 影视天堂"
+    },
+    {
+      "id": "wwgz",
+      "name": "农民影视",
+      "icon": "https://vip.wwgz.cn:5200/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/wwgz.js",
+      "description": "获取的影视站点: 农民影视"
+    },
+    {
+      "id": "7sefun",
+      "name": "七色番动漫",
+      "icon": "https://www.7sefun.top/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/7sefun.js",
+      "description": "获取的影视站点: 七色番动漫"
+    },
+    {
+      "id": "symx",
+      "name": "思源阁码",
+      "icon": "https://symx.cc/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/symx.js",
+      "description": "获取的影视站点: 思源码"
+    },
+    {
+      "id": "apple",
+      "name": "苹果影视",
+      "icon": "https://apple.cc/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/apple.js",
+      "description": "获取的影视站点: 苹果影视"
+    },
+    {
+      "id": "xiaohys",
+      "name": "小红花影视",
+      "icon": "https://xiaohys.cc/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/xiaohys.js",
+      "description": "获取的影视站点: 小红花影视"
+    },
+    {
+      "id": "rrmj",
+      "name": "日日美剧",
+      "icon": "https://rrmj.cc/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/rrmj.js",
+      "description": "获取的影视站点: 日日美剧"
+    },
+    {
+      "id": "xingya",
+      "name": "星牙",
+      "icon": "https://xingya.cc/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/xingya.js",
+      "description": "获取的影视站点: 星牙"
+    },
+    {
+      "id": "iyftv",
+      "name": "伊一影视",
+      "icon": "https://iyitv.cc/favicon.ico",
+      "jsUrl": "https://raw.githubusercontent.com/WayneDuan/nowshowtimejs/main/iyftv.js",
+      "description": "获取的影视站点: 伊一影视"
+    }
+  ]
+}
